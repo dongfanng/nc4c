@@ -179,7 +179,7 @@ class WindProcessor(BaseDataProcessor):
 
             # time 字段为北京时间 (UTC+8)
             beijing_time = pd.Timestamp(timestamp) + pd.Timedelta(hours=8)
-            time_str = beijing_time.strftime("%Y.%m.%d %H:%M:%S")
+            time_str = beijing_time.strftime("%Y-%m-%d %H:%M:%S")
 
             # refTime 字段为当前时刻,UTC 时间
             ref_time = pd.Timestamp(timestamp).strftime("%Y-%m-%dT%H:%M:%S") + "Z"
